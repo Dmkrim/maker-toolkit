@@ -1,14 +1,14 @@
 {
   "id": "./",
-  "name": "Maker Toolkit",
-  "short_name": "Maker",
-  "description": "Maker Toolkit - made with Navon",
+  "name": "Maker Studio",
+  "short_name": "Studio",
+  "description": "Maker Studio - an installable app for a spreadsheet) that works offline: Home, Orders, Board, Calendar, Products, Customers, Price, Charts.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "any",
   "background_color": "#F8FAFC",
-  "theme_color": "#0F766E",
+  "theme_color": "#4F46E5",
   "lang": "en",
   "dir": "auto",
   "categories": [
